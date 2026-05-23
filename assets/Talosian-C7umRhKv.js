@@ -1,0 +1,1 @@
+import{j as t}from"./index-C1nxHTE2.js";import{U as n}from"./UnderMaintenance-yTK-CoO0.js";function o(){return t.jsx(n,{title:"Talosian",description:"Talosian trading automation platform is currently under maintenance. Soon you'll be able to set up automated volume trading with DCA strategies, custom token support, and intelligent scheduling."})}export{o as default};

@@ -1,0 +1,30 @@
+# Cache static assets for 1 year (immutable with hashed filenames)
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Cache all images for 1 month
+/images/*
+  Cache-Control: public, max-age=2592000
+
+/*.svg
+  Cache-Control: public, max-age=2592000
+
+/*.png
+  Cache-Control: public, max-age=2592000
+
+/*.jpg
+  Cache-Control: public, max-age=2592000
+
+/*.webp
+  Cache-Control: public, max-age=2592000
+
+# Cache all videos for 1 month
+/videos/*
+  Cache-Control: public, max-age=2592000
+
+# HTML files - no cache (always fetch fresh)
+/*.html
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache

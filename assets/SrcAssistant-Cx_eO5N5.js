@@ -1,0 +1,1 @@
+import{j as t}from"./index-C1nxHTE2.js";import{U as s}from"./UnderMaintenance-yTK-CoO0.js";function r(){return t.jsx(s,{title:"SRC Assistant",description:"SRC Assistant is currently under maintenance. Soon you'll be able to automate your brand's marketing 24/7 — write ads, schedule posts, and respond to replies instantly with AI-powered tools."})}export{r as default};

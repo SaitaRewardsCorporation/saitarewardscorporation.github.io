@@ -1,0 +1,1 @@
+import{j as e}from"./index-C1nxHTE2.js";import{U as t}from"./UnderMaintenance-yTK-CoO0.js";function n(){return e.jsx(t,{title:"Reward Points",description:"The Reward Points system is currently under maintenance. Soon you'll be able to collect points across every SRC product and redeem them for SRT tokens, exclusive drops, and ecosystem perks."})}export{n as default};

@@ -1,0 +1,88 @@
+<svg width="1240" height="419" viewBox="0 0 1240 419" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Grid lines (static) -->
+<line opacity="0.12" x1="89.5" x2="89.5" y2="419" stroke="url(#paint0_linear_448_1580)"/>
+<line opacity="0.15" x1="266.5" x2="266.5" y2="419" stroke="url(#paint1_linear_448_1580)"/>
+<line opacity="0.15" x1="620.5" x2="620.5" y2="419" stroke="url(#paint2_linear_448_1580)"/>
+<line opacity="0.12" x1="797.5" x2="797.5" y2="419" stroke="url(#paint3_linear_448_1580)"/>
+<line opacity="0.12" x1="443.5" x2="443.5" y2="419" stroke="url(#paint4_linear_448_1580)"/>
+<line opacity="0.15" x1="974.5" x2="974.5" y2="419" stroke="url(#paint5_linear_448_1580)"/>
+<line opacity="0.1" x1="1151.5" x2="1151.5" y2="419" stroke="url(#paint6_linear_448_1580)"/>
+<line opacity="0.15" y1="72.5" x2="1240" y2="72.5" stroke="url(#paint7_linear_448_1580)"/>
+<line opacity="0.1" y1="204.5" x2="1240" y2="204.5" stroke="url(#paint8_linear_448_1580)"/>
+<line opacity="0.15" y1="336.5" x2="1240" y2="336.5" stroke="url(#paint9_linear_448_1580)"/>
+
+<!-- Large star at top right - animated -->
+<g>
+  <path d="M973.5 43L975.834 67.4567L995.067 51.7868L979.136 70.7039L1004 73L979.136 75.2961L995.067 94.2132L975.834 78.5433L973.5 103L971.166 78.5433L951.933 94.2132L967.864 75.2961L943 73L967.864 70.7039L951.933 51.7868L971.166 67.4567L973.5 43Z" fill="white">
+    <animate attributeName="opacity" values="0.8;1;0.8" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+  </path>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+</g>
+
+<!-- Large star at bottom left - animated -->
+<g>
+  <path d="M265.5 304L267.834 328.457L287.067 312.787L271.136 331.704L296 334L271.136 336.296L287.067 355.213L267.834 339.543L265.5 364L263.166 339.543L243.933 355.213L259.864 336.296L235 334L259.864 331.704L243.933 312.787L263.166 328.457L265.5 304Z" fill="white" fill-opacity="0.3">
+    <animate attributeName="fill-opacity" values="0.25;0.4;0.25" dur="7s" repeatCount="indefinite" begin="1s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+  </path>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,5; 0,0" dur="9s" repeatCount="indefinite" begin="0.5s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+</g>
+
+<!-- Small diamond sparkle at bottom right - animated -->
+<g>
+  <path d="M1150.48 325.656L1149.46 334.136L1142.89 338.14L1150.43 339.68L1154.26 347.314L1155.28 338.833L1161.84 334.829L1154.31 333.289L1150.48 325.656Z" fill="#F2D27A">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite" begin="0.3s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+  </path>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="7s" repeatCount="indefinite" begin="1.5s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+</g>
+
+<!-- Small diamond sparkle at top left - animated -->
+<g>
+  <path d="M88.4757 62.6555L87.4579 71.1365L80.8922 75.1402L88.4265 76.6804L92.2597 84.3139L93.2775 75.8329L99.8432 71.8292L92.3089 70.289L88.4757 62.6555Z" fill="#F2D27A">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite" begin="2s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+  </path>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,4; 0,0" dur="8s" repeatCount="indefinite" begin="0.8s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+</g>
+
+<defs>
+<linearGradient id="paint0_linear_448_1580" x1="89" y1="209.5" x2="88" y2="209.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint1_linear_448_1580" x1="266" y1="209.5" x2="265" y2="209.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint2_linear_448_1580" x1="620" y1="209.5" x2="619" y2="209.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint3_linear_448_1580" x1="797" y1="209.5" x2="796" y2="209.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint4_linear_448_1580" x1="443" y1="209.5" x2="442" y2="209.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint5_linear_448_1580" x1="974" y1="209.5" x2="973" y2="209.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint6_linear_448_1580" x1="1151" y1="209.5" x2="1150" y2="209.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint7_linear_448_1580" x1="620" y1="73" x2="620" y2="74" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint8_linear_448_1580" x1="620" y1="205" x2="620" y2="206" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+<linearGradient id="paint9_linear_448_1580" x1="620" y1="337" x2="620" y2="338" gradientUnits="userSpaceOnUse">
+<stop stop-color="#666666"/>
+<stop offset="1" stop-color="#F2D27A"/>
+</linearGradient>
+</defs>
+</svg>

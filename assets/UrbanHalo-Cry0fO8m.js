@@ -1,0 +1,1 @@
+import{j as e}from"./index-C1nxHTE2.js";import{U as r}from"./UnderMaintenance-yTK-CoO0.js";function a(){return e.jsx(r,{title:"Urban Halo",description:"Urban Halo store is currently under maintenance. Soon you'll be able to explore premium streetwear, accessories, and exclusive drops where designers earn commission and SRT holders earn more."})}export{a as default};

@@ -1,0 +1,1 @@
+import{j as e}from"./index-C1nxHTE2.js";import{U as r}from"./UnderMaintenance-yTK-CoO0.js";function n(){return e.jsx(r,{title:"Store",description:"The SRC Store is currently under maintenance. Soon you'll be able to explore products from our ecosystem and earn rewards on your purchases. Check back soon!"})}export{n as default};

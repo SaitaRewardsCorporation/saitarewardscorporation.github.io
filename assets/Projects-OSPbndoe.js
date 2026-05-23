@@ -1,0 +1,1 @@
+import{j as e}from"./index-C1nxHTE2.js";import{U as r}from"./UnderMaintenance-yTK-CoO0.js";function t(){return e.jsx(r,{title:"Projects",description:"The Projects overview page is currently under maintenance. We're working on bringing you a comprehensive view of all SRC ecosystem projects. Check back soon!"})}export{t as default};

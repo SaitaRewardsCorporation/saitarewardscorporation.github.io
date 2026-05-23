@@ -1,0 +1,1 @@
+import{j as e}from"./index-C1nxHTE2.js";import{U as t}from"./UnderMaintenance-yTK-CoO0.js";function o(){return e.jsx(t,{title:"Project Sentinel",description:"Project Sentinel security suite is currently under maintenance. Soon you'll have access to honeypot detection, secure transfers, CyberVault protection, and real-time threat alerts."})}export{o as default};

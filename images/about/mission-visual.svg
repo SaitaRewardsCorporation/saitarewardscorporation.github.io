@@ -1,0 +1,122 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background glow -->
+  <defs>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C6A85A" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#C6A85A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6A85A" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#C6A85A" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#C6A85A" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Central glow -->
+  <circle cx="200" cy="200" r="150" fill="url(#centerGlow)">
+    <animate attributeName="r" values="140;160;140" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    <animate attributeName="opacity" values="0.8;1;0.8" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+  </circle>
+
+  <!-- Connecting lines -->
+  <g stroke="url(#lineGrad)" stroke-width="1" fill="none">
+    <!-- Line 1: Top to center -->
+    <line x1="200" y1="80" x2="200" y2="200">
+      <animate attributeName="stroke-opacity" values="0.2;0.5;0.2" dur="6s" repeatCount="indefinite" begin="0s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </line>
+    <!-- Line 2: Top-right to center -->
+    <line x1="290" y1="110" x2="200" y2="200">
+      <animate attributeName="stroke-opacity" values="0.2;0.5;0.2" dur="6s" repeatCount="indefinite" begin="0.5s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </line>
+    <!-- Line 3: Right to center -->
+    <line x1="320" y1="200" x2="200" y2="200">
+      <animate attributeName="stroke-opacity" values="0.2;0.5;0.2" dur="6s" repeatCount="indefinite" begin="1s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </line>
+    <!-- Line 4: Bottom-right to center -->
+    <line x1="290" y1="290" x2="200" y2="200">
+      <animate attributeName="stroke-opacity" values="0.2;0.5;0.2" dur="6s" repeatCount="indefinite" begin="1.5s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </line>
+    <!-- Line 5: Bottom to center -->
+    <line x1="200" y1="320" x2="200" y2="200">
+      <animate attributeName="stroke-opacity" values="0.2;0.5;0.2" dur="6s" repeatCount="indefinite" begin="2s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </line>
+    <!-- Line 6: Bottom-left to center -->
+    <line x1="110" y1="290" x2="200" y2="200">
+      <animate attributeName="stroke-opacity" values="0.2;0.5;0.2" dur="6s" repeatCount="indefinite" begin="2.5s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </line>
+    <!-- Line 7: Left to center -->
+    <line x1="80" y1="200" x2="200" y2="200">
+      <animate attributeName="stroke-opacity" values="0.2;0.5;0.2" dur="6s" repeatCount="indefinite" begin="3s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </line>
+    <!-- Line 8: Top-left to center -->
+    <line x1="110" y1="110" x2="200" y2="200">
+      <animate attributeName="stroke-opacity" values="0.2;0.5;0.2" dur="6s" repeatCount="indefinite" begin="3.5s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </line>
+  </g>
+
+  <!-- Outer nodes -->
+  <g>
+    <!-- Node 1: Top -->
+    <circle cx="200" cy="80" r="8" fill="#C6A85A" opacity="0.6">
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="5s" repeatCount="indefinite" begin="0s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="7;9;7" dur="5s" repeatCount="indefinite" begin="0s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+    <!-- Node 2: Top-right -->
+    <circle cx="290" cy="110" r="6" fill="#C6A85A" opacity="0.5">
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="5s" repeatCount="indefinite" begin="0.6s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="5;7;5" dur="5s" repeatCount="indefinite" begin="0.6s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+    <!-- Node 3: Right -->
+    <circle cx="320" cy="200" r="7" fill="#C6A85A" opacity="0.55">
+      <animate attributeName="opacity" values="0.35;0.75;0.35" dur="5s" repeatCount="indefinite" begin="1.2s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="6;8;6" dur="5s" repeatCount="indefinite" begin="1.2s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+    <!-- Node 4: Bottom-right -->
+    <circle cx="290" cy="290" r="5" fill="#C6A85A" opacity="0.45">
+      <animate attributeName="opacity" values="0.3;0.65;0.3" dur="5s" repeatCount="indefinite" begin="1.8s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="4;6;4" dur="5s" repeatCount="indefinite" begin="1.8s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+    <!-- Node 5: Bottom -->
+    <circle cx="200" cy="320" r="7" fill="#C6A85A" opacity="0.5">
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="5s" repeatCount="indefinite" begin="2.4s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="6;8;6" dur="5s" repeatCount="indefinite" begin="2.4s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+    <!-- Node 6: Bottom-left -->
+    <circle cx="110" cy="290" r="6" fill="#C6A85A" opacity="0.5">
+      <animate attributeName="opacity" values="0.35;0.7;0.35" dur="5s" repeatCount="indefinite" begin="3s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="5;7;5" dur="5s" repeatCount="indefinite" begin="3s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+    <!-- Node 7: Left -->
+    <circle cx="80" cy="200" r="8" fill="#C6A85A" opacity="0.6">
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="5s" repeatCount="indefinite" begin="3.6s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="7;9;7" dur="5s" repeatCount="indefinite" begin="3.6s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+    <!-- Node 8: Top-left -->
+    <circle cx="110" cy="110" r="5" fill="#C6A85A" opacity="0.45">
+      <animate attributeName="opacity" values="0.3;0.65;0.3" dur="5s" repeatCount="indefinite" begin="4.2s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="4;6;4" dur="5s" repeatCount="indefinite" begin="4.2s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+  </g>
+
+  <!-- Center node (main) -->
+  <g>
+    <circle cx="200" cy="200" r="20" fill="#C6A85A" opacity="0.15">
+      <animate attributeName="r" values="18;24;18" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+    <circle cx="200" cy="200" r="12" fill="#C6A85A" opacity="0.8">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+      <animate attributeName="r" values="11;13;11" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </circle>
+  </g>
+
+  <!-- Decorative orbit rings -->
+  <g stroke="#C6A85A" fill="none" stroke-width="0.5">
+    <ellipse cx="200" cy="200" rx="100" ry="40" opacity="0.15" transform="rotate(-20 200 200)">
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </ellipse>
+    <ellipse cx="200" cy="200" rx="130" ry="50" opacity="0.1" transform="rotate(25 200 200)">
+      <animate attributeName="opacity" values="0.08;0.15;0.08" dur="12s" repeatCount="indefinite" begin="2s" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1"/>
+    </ellipse>
+  </g>
+</svg>

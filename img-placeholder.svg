@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none" width="100%" height="100%">
+  <defs>
+    <!-- Animated diagonal line pattern -->
+    <pattern id="diag-pattern" width="8" height="8" patternUnits="userSpaceOnUse">
+      <line x1="-2" y1="10" x2="10" y2="-2" stroke="rgba(198,168,90,0.12)" stroke-width="0.5"/>
+      <line x1="-2" y1="2" x2="2" y2="-2" stroke="rgba(198,168,90,0.12)" stroke-width="0.5"/>
+      <!-- Animate pattern position -->
+      <animateTransform
+        attributeName="patternTransform"
+        type="translate"
+        from="0 0"
+        to="8 8"
+        dur="3s"
+        repeatCount="indefinite"
+      />
+    </pattern>
+    
+    <!-- Corner triangle clip paths using percentages via symbols -->
+    <symbol id="corner-tl" viewBox="0 0 12 12">
+      <polygon points="0,0 12,0 0,12" fill="#C6A85A" opacity="0.7"/>
+    </symbol>
+    <symbol id="corner-tr" viewBox="0 0 12 12">
+      <polygon points="0,0 12,0 12,12" fill="#C6A85A" opacity="0.7"/>
+    </symbol>
+    <symbol id="corner-bl" viewBox="0 0 12 12">
+      <polygon points="0,0 0,12 12,12" fill="#C6A85A" opacity="0.7"/>
+    </symbol>
+    <symbol id="corner-br" viewBox="0 0 12 12">
+      <polygon points="12,0 0,12 12,12" fill="#C6A85A" opacity="0.7"/>
+    </symbol>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#0a0a0a"/>
+  
+  <!-- Animated diagonal pattern -->
+  <rect width="100%" height="100%" fill="url(#diag-pattern)"/>
+  
+  <!-- Subtle pulse overlay -->
+  <rect width="100%" height="100%" fill="rgba(198,168,90,0.02)">
+    <animate
+      attributeName="opacity"
+      values="0;0.04;0"
+      dur="4s"
+      repeatCount="indefinite"
+    />
+  </rect>
+  
+  <!-- Right triangle corners -->
+  <use href="#corner-tl" x="0" y="0" width="10" height="10"/>
+  <use href="#corner-tr" x="90" y="0" width="10" height="10"/>
+  <use href="#corner-bl" x="0" y="90" width="10" height="10"/>
+  <use href="#corner-br" x="90" y="90" width="10" height="10"/>
+</svg>

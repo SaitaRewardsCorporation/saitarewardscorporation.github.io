@@ -1,0 +1,126 @@
+<svg width="100%" viewBox="0 0 148 148" role="img" xmlns="http://www.w3.org/2000/svg" style="">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Trading Dashboard</title>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Mini trading dashboard with animated stat counters and a live sparkline chart</desc>
+  <rect width="138" height="138" fill="#000000" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Outer card border -->
+  <rect x="6" y="6" width="126" height="126" rx="6" fill="#080808" stroke="#c6a85a" stroke-width="0.7" stroke-opacity="0.4" opacity="0" style="fill:rgb(8, 8, 8);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.1s" fill="freeze" style="fill:rgb(8, 8, 8);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </rect>
+
+  <!-- Title bar -->
+  <rect x="6" y="6" width="126" height="16" rx="6" fill="#c6a85a" fill-opacity="0.1" opacity="0" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.1s" fill="freeze" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </rect>
+  <!-- live dot -->
+  <circle cx="18" cy="14" r="3" fill="#4caf75" opacity="0" style="fill:rgb(76, 175, 117);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.3s" fill="freeze" style="fill:rgb(76, 175, 117);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <animate attributeName="r" values="3;4.2;3" dur="1.2s" begin="0.6s" repeatCount="indefinite" style="fill:rgb(76, 175, 117);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <animate attributeName="fill-opacity" values="1;0.5;1" dur="1.2s" begin="0.6s" repeatCount="indefinite" style="fill:rgb(76, 175, 117);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </circle>
+  <text x="25" y="17" font-family="system-ui,sans-serif" font-size="6" font-weight="700" fill="#c6a85a" opacity="0" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:6px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    TRADING DASHBOARD
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.3s" fill="freeze" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:6px;font-weight:700;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+
+  <!-- Stat row 1: Total Invested / Portfolio Value -->
+  <!-- Divider -->
+  <line x1="12" y1="26" x2="126" y2="26" stroke="#c6a85a" stroke-width="0.4" stroke-opacity="0.2" opacity="0" style="fill:rgb(0, 0, 0);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.5s" fill="freeze" style="fill:rgb(0, 0, 0);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </line>
+
+  <!-- Stat box 1 — Invested -->
+  <text x="12" y="36" font-family="system-ui,sans-serif" font-size="5" fill="#ffffff" fill-opacity="0.4" opacity="0" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    INVESTED
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.5s" fill="freeze" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+  <text x="12" y="47" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="start" opacity="0" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:9.5px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    $2,400
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.7s" fill="freeze" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:9.5px;font-weight:700;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+
+  <!-- Divider vertical -->
+  <line x1="72" y1="27" x2="72" y2="56" stroke="#c6a85a" stroke-width="0.4" stroke-opacity="0.2" opacity="0" style="fill:rgb(0, 0, 0);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.5s" fill="freeze" style="fill:rgb(0, 0, 0);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </line>
+
+  <!-- Stat box 2 — Value -->
+  <text x="78" y="36" font-family="system-ui,sans-serif" font-size="5" fill="#ffffff" fill-opacity="0.4" opacity="0" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    VALUE
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.5s" fill="freeze" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+  <text x="78" y="47" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#c6a85a" opacity="0" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:9.5px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    $2,741
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.9s" fill="freeze" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:9.5px;font-weight:700;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+
+  <!-- P&L badge -->
+  <rect x="78" y="50" width="36" height="9" rx="3" fill="#0d2b17" stroke="#4caf75" stroke-width="0.5" opacity="0" style="fill:rgb(13, 43, 23);stroke:rgb(76, 175, 117);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.1s" fill="freeze" style="fill:rgb(13, 43, 23);stroke:rgb(76, 175, 117);color:rgb(255, 255, 255);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </rect>
+  <text x="96" y="57" font-family="system-ui,sans-serif" font-size="5.5" font-weight="700" fill="#4caf75" text-anchor="middle" opacity="0" style="fill:rgb(76, 175, 117);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5.5px;font-weight:700;text-anchor:middle;dominant-baseline:auto">
+    +14.2%
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.1s" fill="freeze" style="fill:rgb(76, 175, 117);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5.5px;font-weight:700;text-anchor:middle;dominant-baseline:auto"/>
+  </text>
+
+  <!-- Divider -->
+  <line x1="12" y1="62" x2="126" y2="62" stroke="#c6a85a" stroke-width="0.4" stroke-opacity="0.2" opacity="0" style="fill:rgb(0, 0, 0);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.7s" fill="freeze" style="fill:rgb(0, 0, 0);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </line>
+
+  <!-- Stat row 2: Trades / Tokens -->
+  <text x="12" y="71" font-family="system-ui,sans-serif" font-size="5" fill="#ffffff" fill-opacity="0.4" opacity="0" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    TRADES
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.8s" fill="freeze" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+  <text x="12" y="80" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#ffffff" opacity="0" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:9px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    38
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.0s" fill="freeze" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:9px;font-weight:700;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+
+  <text x="78" y="71" font-family="system-ui,sans-serif" font-size="5" fill="#ffffff" fill-opacity="0.4" opacity="0" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    TOKENS
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.8s" fill="freeze" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+  <text x="78" y="80" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#ffffff" opacity="0" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:9px;font-weight:700;text-anchor:start;dominant-baseline:auto">
+    5
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.0s" fill="freeze" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:9px;font-weight:700;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+
+  <!-- Divider -->
+  <line x1="12" y1="86" x2="126" y2="86" stroke="#c6a85a" stroke-width="0.4" stroke-opacity="0.2" opacity="0" style="fill:rgb(0, 0, 0);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.0s" fill="freeze" style="fill:rgb(0, 0, 0);stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </line>
+
+  <!-- Sparkline area — portfolio value over month -->
+  <!-- label -->
+  <text x="12" y="94" font-family="system-ui,sans-serif" font-size="5" fill="#ffffff" fill-opacity="0.4" opacity="0" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    PORTFOLIO TREND
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.1s" fill="freeze" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:system-ui, sans-serif;font-size:5px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </text>
+
+  <!-- Sparkline baseline -->
+  <line x1="12" y1="126" x2="126" y2="126" stroke="#ffffff" stroke-width="0.3" stroke-opacity="0.1" opacity="0" style="fill:rgb(0, 0, 0);stroke:rgb(255, 255, 255);color:rgb(255, 255, 255);stroke-width:0.3px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.2s" fill="freeze" style="fill:rgb(0, 0, 0);stroke:rgb(255, 255, 255);color:rgb(255, 255, 255);stroke-width:0.3px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </line>
+
+  <!-- Sparkline path — grows in via stroke-dasharray trick -->
+  <!-- Path: a noisy upward trend across the chart, y from ~120 down to ~100 with dips -->
+  <path d="M12,122 L22,119 L31,121 L40,116 L49,118 L58,112 L67,114 L76,108 L85,110 L94,104 L103,107 L112,101 L121,103 L126,99" fill="none" stroke="#c6a85a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="200" stroke-dashoffset="200" opacity="0" style="fill:none;stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:1.2px;stroke-dasharray:200px;stroke-linecap:round;stroke-linejoin:round;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.1s" begin="1.2s" fill="freeze" style="fill:none;stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:1.2px;stroke-dasharray:200px;stroke-linecap:round;stroke-linejoin:round;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <animate attributeName="stroke-dashoffset" from="200" to="0" dur="1s" begin="1.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1" style="fill:none;stroke:rgb(198, 168, 90);color:rgb(255, 255, 255);stroke-width:1.2px;stroke-dasharray:200px;stroke-linecap:round;stroke-linejoin:round;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </path>
+
+  <!-- Area fill under sparkline -->
+  <path d="M12,122 L22,119 L31,121 L40,116 L49,118 L58,112 L67,114 L76,108 L85,110 L94,104 L103,107 L112,101 L121,103 L126,99 L126,126 L12,126 Z" fill="#c6a85a" fill-opacity="0" opacity="0" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.1s" begin="2.2s" fill="freeze" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <animate attributeName="fill-opacity" from="0" to="0.08" dur="0.5s" begin="2.2s" fill="freeze" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </path>
+
+  <!-- Sparkline end dot (pulsing) -->
+  <circle cx="126" cy="99" r="2.5" fill="#c6a85a" opacity="0" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.815121;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="2.2s" fill="freeze" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <animate attributeName="r" values="2.5;4;2.5" dur="1.4s" begin="2.4s" repeatCount="indefinite" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <animate attributeName="opacity" values="1;0.4;1" dur="1.4s" begin="2.4s" repeatCount="indefinite" style="fill:rgb(198, 168, 90);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </circle>
+</svg>
